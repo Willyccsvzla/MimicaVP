@@ -1,20 +1,11 @@
 package com.example.mimicavp.model
 
-// Configuración de la partida
 data class GameConfig(
     val playerNames: List<String> = listOf("Jugador 1", "Jugador 2"),
     val roundTimeSeconds: Int = 60,
-    val selectedCategories: Set<String> = setOf("Venezuela", "Perú")
+    val selectedCategories: Set<String> = setOf("Venezuela", "Películas", "Música")
 )
-
-// Resultado de un jugador al terminar su ronda
-data class PlayerResult(
-    val playerName: String,
-    val score: Int,       // aciertos
-    val skipped: Int      // pases
-)
-
-// Estado de UI de la pantalla de juego
+data class PlayerResult(val playerName: String, val score: Int, val skipped: Int)
 data class GameUiState(
     val currentWord: String = "",
     val currentPlayerName: String = "",
