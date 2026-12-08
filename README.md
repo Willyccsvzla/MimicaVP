@@ -4,6 +4,8 @@ Juego de mímica y charadas para Android, diseñado con **Jetpack Compose + Mate
 
 ## Novedades
 
+- **Build actual:** orientación horizontal (landscape), con tarjetas de palabra que cambian de fondo de color en cada palabra.
+
 - **Pantalla horizontal (landscape)** bloqueada para una experiencia cómoda al compartir el teléfono.
 - **Fondo de color diferente por palabra:** cada tarjeta recibe un color vibrante aleatorio al aparecer la nueva palabra; animación de entrada, contraste blanco y tarjeta Material 3.
 - **18 categorías y cientos de palabras**: Películas, Música, Cultura, Países y lugares, Comidas, Venezuela, Animales, Deportes, Oficios y profesiones, Cosas cotidianas, Videojuegos, Superhéroes y personajes, Objetos, Naturaleza y clima, Memes y situaciones virales, Fiesta y tragos (modo social), Retos de actuación y Humor absurdo.
