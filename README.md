@@ -4,8 +4,8 @@ Juego de mímica y charadas para Android, diseñado con **Jetpack Compose + Mate
 
 ## Novedades
 
-- **Pantalla vertical (portrait)** bloqueada para pasar el teléfono cómodamente.
-- **Paleta aleatoria por palabra:** cada tarjeta cambia a un color vibrante distinto al aparecer la nueva palabra; animación de entrada, contraste blanco y tarjeta Material 3.
+- **Pantalla horizontal (landscape)** bloqueada para una experiencia cómoda al compartir el teléfono.
+- **Fondo de color diferente por palabra:** cada tarjeta recibe un color vibrante aleatorio al aparecer la nueva palabra; animación de entrada, contraste blanco y tarjeta Material 3.
 - **18 categorías y cientos de palabras**: Películas, Música, Cultura, Países y lugares, Comidas, Venezuela, Animales, Deportes, Oficios y profesiones, Cosas cotidianas, Videojuegos, Superhéroes y personajes, Objetos, Naturaleza y clima, Memes y situaciones virales, Fiesta y tragos (modo social), Retos de actuación y Humor absurdo.
 - Partidas de 2 a 6 jugadores, nombres configurables, turnos, temporizador de 60/90/120 segundos, aciertos/pases y ranking final.
 - Selección múltiple de categorías, validación de nombres vacíos o duplicados y preferencias guardadas.
@@ -41,7 +41,7 @@ El workflow **Build APK** se ejecuta con cada push a `main` y también manualmen
 
 ## Capturas de pantalla
 
-Pantallas a documentar: **Inicio**, **Preparar partida** (jugadores y categorías), **Ronda** (palabra de color aleatorio, contador y botones) y **Ranking**.
+Pantallas a documentar: **Inicio**, **Preparar partida** (jugadores y categorías), **Ronda** (palabra con fondo de color aleatorio, contador y botones) y **Ranking**.
 
 Para añadir capturas reales del dispositivo, guarda imágenes en `docs/screenshots/` como `home.png`, `config.png`, `game.png` y `ranking.png`. No incluimos mockups como si fueran capturas reales: deben tomarse de la app instalada para representar fielmente la compilación.
 
