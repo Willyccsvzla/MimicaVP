@@ -60,7 +60,7 @@ fun WordCard(word: String, modifier: Modifier = Modifier) {
                 fontSize = 42.sp
             ),
             textAlign = TextAlign.Center,
-            color = MaterialTheme.colorScheme.onBackground,
+            color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp)
         )
     }
@@ -150,8 +150,8 @@ fun ActionButtons(
             enabled  = enabled,
             modifier = Modifier.weight(1f).padding(start = 8.dp).size(height = 72.dp, width = 1.dp),
             colors   = ButtonDefaults.buttonColors(
-                containerColor = Color(0xFF2E7D32),
-                contentColor   = Color.White
+                containerColor = MaterialTheme.colorScheme.secondary,
+                contentColor   = MaterialTheme.colorScheme.onSecondary
             ),
             shape    = MaterialTheme.shapes.extraLarge
         ) {
