@@ -32,7 +32,7 @@ class GameViewModel : ViewModel() {
     // Job del temporizador (cancelable)
     private var timerJob: Job? = null
 
-    // ─── Inicialización de partida ────────────────────────────────────────────────────
+    // ─── Inicialización de partida ─────────────────────────────────────────────
 
     /**
      * Llama esto desde ConfigScreen antes de navegar al juego.
@@ -62,7 +62,7 @@ class GameViewModel : ViewModel() {
         }
     }
 
-    // ─── Control del temporizador ─────────────────────────────────────────────────
+    // ─── Control del temporizador ──────────────────────────────────────────────
 
     /** Arranca el countdown del jugador actual */
     fun startTimer() {
@@ -71,11 +71,12 @@ class GameViewModel : ViewModel() {
 
         timerJob = viewModelScope.launch {
             while (_uiState.value.timeLeftSeconds > 0 && _uiState.value.isRunning) {
-                delay(1000)
+                delay(1_000)
                 _uiState.update { it.copy(timeLeftSeconds = it.timeLeftSeconds - 1) }
-                if (_uiState.value.timeLeftSeconds <= 0) {
-                    endRound()
-                }
+            }
+            // Tiempo agotado → terminar ronda
+            if (_uiState.value.timeLeftSeconds <= 0) {
+                endRound()
             }
         }
     }
@@ -83,9 +84,10 @@ class GameViewModel : ViewModel() {
     private fun stopTimer() {
         timerJob?.cancel()
         timerJob = null
+        _uiState.update { it.copy(isRunning = false) }
     }
 
-    // ─── Acciones del jugador ─────────────────────────────────────────────────
+    // ─── Acciones del jugador ──────────────────────────────────────────────────
 
     /** El jugador adivinó correctamente */
     fun onGotIt() {
@@ -150,7 +152,7 @@ class GameViewModel : ViewModel() {
         }
     }
 
-    // ─── Helpers ───────────────────────────────────────────────────────────────────────
+    // ─── Helpers ───────────────────────────────────────────────────────────────
 
     /** Devuelve la siguiente palabra del pool (cíclico si se acaban) */
     private fun nextWord(): String {

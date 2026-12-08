@@ -57,7 +57,8 @@ object WordsData {
                 "Pizza", "Hamburguesa", "Sushi", "Tacos", "Pasta",
                 "Arroz con Pollo", "Paella", "Ceviche", "Arepa", "Empanada",
                 "Hot Dog", "Nuggets", "Lasaña", "Ramen", "Curry",
-                "Crepes", "Waffle", "Brownie", "Cheesecake", "Helado"
+                "Crepes", "Waffle", "Brownie", "Cheesecake", "Tiramisú",
+                "Lomo Saltado", "Anticucho", "Hallaca", "Pabellón Criollo", "Tequeños"
             )
         ),
 
@@ -65,7 +66,8 @@ object WordsData {
             name = "Venezuela",
             words = listOf(
                 // Comidas venezolanas
-                "Arepa", "Pabellón", "Hallaca", "Cachapa", "Tequeño",
+                "Arepa", "Pabellón Criollo", "Hallaca", "Tequeños", "Cachapa",
+                "Perico", "Mandoca", "Chicha", "Papelón con Limón", "Caraotas",
                 "Asado Negro", "Mondongo", "Sancocho", "Tostones", "Yuca Frita",
                 "Punta Trasera", "Pollo en Brasa", "Bollo Pelón", "Golfeado", "Bienmesabe",
 

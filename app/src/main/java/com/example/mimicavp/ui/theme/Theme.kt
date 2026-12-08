@@ -11,6 +11,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
+// Colores inspirados en banderas de Venezuela y Perú
+// Venezuela: amarillo, azul, rojo  |  Perú: rojo y blanco
 val VpYellow   = Color(0xFFFFD600)
 val VpRed      = Color(0xFFD32F2F)
 val VpBlue     = Color(0xFF1565C0)
@@ -55,6 +57,7 @@ fun MimicaVPTheme(
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
+        // Dynamic Color disponible en Android 12+
         Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
             val ctx = LocalContext.current
             if (darkTheme) dynamicDarkColorScheme(ctx) else dynamicLightColorScheme(ctx)
